@@ -1,0 +1,207 @@
+/* ==========================================================================
+   FUZECOMS — BASE
+   Design tokens, reset, typography, layout utilities.
+   Everything colour/spacing related lives in the :root tokens below, so the
+   whole site can be re-themed from this one block.
+   ========================================================================== */
+
+:root {
+  /* --- Brand colour language (taken from the logo mark) --- */
+  --orange: #F15A3A;
+  --red: #FE2E4B;
+  --magenta: #b3248a;
+  --purple: #7a12a8;
+
+  /* Signature gradient: orange → red → magenta → purple */
+  --grad: linear-gradient(100deg, #F15A3A 0%, #FE2E4B 42%, #b3248a 78%, #7a12a8 100%);
+  /* Lighter twin of the gradient — used for text on dark backgrounds so it stays legible */
+  --grad-text: linear-gradient(100deg, #F15A3A 0%, #FE2E4B 55%, #e0368f 100%);
+
+  /* --- Neutrals --- */
+  --bg: #0F0E0E;            /* near-black foundation */
+  --bg-2: #161316;          /* raised dark surface */
+  --grey: #4B4A4B;          /* brand grey: borders, quiet surfaces */
+  --text: #FFFFFF;          /* text on dark */
+  --muted: #b0afb0;         /* secondary text on dark */
+  --line: rgba(255, 255, 255, 0.14);
+
+  --paper: #161316;         /* "paper" sections are now the second dark surface */
+  --ink: #FFFFFF;           /* text on paper sections */
+  --ink-muted: #b0afb0;     /* secondary text on paper sections */
+  --paper-line: rgba(255, 255, 255, 0.14);
+
+  /* --- Type --- */
+  --font-display: "General Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-body: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif;
+
+  /* --- Layout --- */
+  --gutter: clamp(20px, 4.2vw, 68px);
+  --maxw: 1440px;
+  --header-h: 84px;
+  --header-h-compact: 62px;
+
+  /* --- Motion --- */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+/* ---------- Reset ---------- */
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html {
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-h-compact) + 16px);
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+img, svg, video { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+h1, h2, h3, h4, p, figure, blockquote { margin: 0; }
+address { font-style: normal; }
+
+/* Visible focus for keyboard users (never removed) */
+:focus-visible {
+  outline: 2px solid #ff7a4d;
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+.on-paper :focus-visible { outline-color: var(--red); }
+
+::selection { background: var(--magenta); color: #fff; }
+
+.skip-link {
+  position: fixed; left: 16px; top: -64px; z-index: 1000;
+  background: #fff; color: #000; padding: 12px 18px; font-weight: 700;
+  transition: top 0.2s var(--ease);
+}
+.skip-link:focus { top: 16px; }
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* ---------- Typography ---------- */
+.display,
+h1, h2, h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 0.92;
+  letter-spacing: -0.025em;
+  text-transform: uppercase;
+}
+
+.h-mega { font-size: clamp(2.35rem, 9.4vw, 9.5rem); }
+.h-xl   { font-size: clamp(2.3rem, 7.2vw, 7rem); }
+.h-lg   { font-size: clamp(2rem, 5.2vw, 4.75rem); }
+.h-md   { font-size: clamp(1.6rem, 3.2vw, 2.9rem); line-height: 0.98; }
+.h-sm   { font-size: clamp(1.25rem, 2vw, 1.75rem); line-height: 1.05; }
+
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 12px;
+  font-family: var(--font-body);
+  font-size: 0.78rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--muted);
+}
+.eyebrow::before {
+  content: ""; width: 34px; height: 2px; background: var(--grad); flex: none;
+}
+.on-paper .eyebrow { color: var(--ink-muted); }
+
+.lede {
+  font-size: clamp(1.1rem, 1.7vw, 1.45rem);
+  line-height: 1.5;
+  color: var(--muted);
+  max-width: 44ch;
+}
+.on-paper .lede { color: var(--ink-muted); }
+
+.grad-text {
+  color: #ff6a3a; /* fallback */
+  background: var(--grad-text);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradShift 9s ease-in-out infinite alternate;
+}
+.on-paper .grad-text { background-image: var(--grad); }
+@keyframes gradShift { to { background-position: 100% 0; } }
+
+/* ---------- Layout ---------- */
+.container {
+  width: 100%;
+  max-width: var(--maxw);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.section { position: relative; padding-block: clamp(80px, 12vw, 190px); }
+.section--tight { padding-block: clamp(56px, 8vw, 120px); }
+
+.on-paper { background: var(--paper); color: var(--ink); }
+.on-dark  { background: var(--bg); color: var(--text); }
+.on-dark-2 { background: var(--bg-2); color: var(--text); }
+
+/* Subtle film grain — one fixed overlay for the whole site (inline SVG, no request) */
+.grain {
+  pointer-events: none; position: fixed; inset: -50%; z-index: 900;
+  width: 200%; height: 200%; opacity: 0.07; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  animation: grainMove 1.2s steps(6) infinite;
+}
+@keyframes grainMove {
+  0% { transform: translate(0, 0); } 20% { transform: translate(-3%, 2%); }
+  40% { transform: translate(2%, -3%); } 60% { transform: translate(-2%, -1%); }
+  80% { transform: translate(3%, 3%); } 100% { transform: translate(0, 0); }
+}
+
+/* ---------- Scroll reveal system ----------
+   Elements start hidden ONLY when JS is running (html.js), so the site is
+   fully readable without JavaScript. */
+.js [data-reveal] {
+  opacity: 0; transform: translateY(34px);
+  transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
+  transition-delay: var(--d, 0s);
+}
+.js [data-reveal="fade"] { transform: none; }
+.js [data-reveal="left"] { transform: translateX(-40px); }
+.js [data-reveal="right"] { transform: translateX(40px); }
+.js [data-reveal].is-in { opacity: 1; transform: none; }
+
+/* Masked line reveal: <span class="line"><span class="line-in">TEXT</span></span> */
+.line { display: block; overflow: hidden; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+.line-in { display: block; }
+.js .line-in {
+  transform: translateY(112%);
+  transition: transform 1.1s var(--ease);
+  transition-delay: calc(var(--d, 0s) + var(--i, 0) * 0.09s);
+}
+.js .is-in .line-in,
+.js .line-in.is-in { transform: none; }
+
+/* Image mask reveal */
+.js [data-mask] { clip-path: inset(0 0 100% 0); transition: clip-path 1.3s var(--ease); }
+.js [data-mask].is-in { clip-path: inset(0 0 0 0); }
+
+/* Gradient text inside masked lines should only be as wide as the words (so the gradient spans the text, not the row) */
+.line-in.grad-text { display: inline-block; }
