@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FuzeComs | Creative Agency &amp; Strategic Communications</title>
+  <meta name="description" content="FuzeComs (Fuzelihle Communications) is a South African creative agency offering creative direction, social media marketing, marketing consultancy, brand strategy, web development and events.">
+  <meta name="theme-color" content="#0F0E0E">
+  <!-- LAUNCH: add <link rel="canonical" href="https://YOUR-DOMAIN/index.html"> and make the og:image URL absolute -->
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FuzeComs">
+  <meta property="og:title" content="FuzeComs | Creative Agency &amp; Strategic Communications">
+  <meta property="og:description" content="FuzeComs (Fuzelihle Communications) is a South African creative agency offering creative direction, social media marketing, marketing consultancy, brand strategy, web development and events.">
+  <meta property="og:image" content="assets/images/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Icons -->
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/images/favicon-512.png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+
+  <!-- Sets html.js early (reveal animations only hide content when JS runs) and arms the page-transition cover -->
+  <script>document.documentElement.classList.add("js");try{if(sessionStorage.getItem("fz-pt")){document.documentElement.classList.add("pt-enter");sessionStorage.removeItem("fz-pt")}}catch(e){}</script>
+
+  <!-- Fonts: General Sans (display, via Fontshare) + Helvetica (body, system font). See README for self-hosting. -->
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/home.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "FuzeComs",
+  "alternateName": "Fuzelihle Communications",
+  "slogan": "Spoken Plans Of Prosperity",
+  "description": "A South African creative agency working across creative, marketing, branding, digital and events."
+}
+</script>
+</head>
+<body class="">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<header class="site-header" data-header>
+  <div class="site-header__inner">
+    <a class="brand" href="index.html" aria-label="FuzeComs — Fuzelihle Communications, home">
+      <img src="assets/images/logo-linear-white.png" width="1200" height="366" alt="FuzeComs — Fuzelihle Communications">
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="insights.html">Insights</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--sm nav-cta" href="contact.html" data-magnetic>Start a project <span class="btn__arrow" aria-hidden="true">→</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="menu-toggle__label">Menu</span><span class="menu-toggle__bars" aria-hidden="true"></span>
+    </button>
+  </div>
+</header>
+
+<!-- Full-screen mobile menu -->
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Site menu">
+  <ul class="menu__list">
+    <li style="--i:0"><a href="index.html" aria-current="page"><span>01</span>Home</a></li>
+    <li style="--i:1"><a href="about.html"><span>02</span>About</a></li>
+    <li style="--i:2"><a href="services.html"><span>03</span>Services</a></li>
+    <li style="--i:3"><a href="work.html"><span>04</span>Work</a></li>
+    <li style="--i:4"><a href="events.html"><span>05</span>Events</a></li>
+    <li style="--i:5"><a href="insights.html"><span>06</span>Insights</a></li>
+    <li style="--i:6"><a href="contact.html"><span>07</span>Contact</a></li>
+  </ul>
+  <div class="menu__foot">
+    <a class="btn " href="contact.html" >Start a project <span class="btn__arrow" aria-hidden="true">→</span></a>
+    <p class="menu__motto">Spoken Plans Of Prosperity.</p>
+    <p><a data-contact="email" class="placeholder-text">[ your email address ]</a></p>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- 1 · HERO -->
+<section class="hero on-dark" data-hero aria-labelledby="hero-title">
+  <div class="hero__bg" aria-hidden="true">
+    <div class="hero__glow"></div>
+    <!-- Hero background: grey FUZECOMS wordmark (assets/images/hero-logo-gray.png) -->
+    <div class="hero__mark"><img src="assets/images/hero-logo-gray.png" width="1600" height="462" alt=""></div>
+  </div>
+  <div class="container hero__inner">
+    <h1 id="hero-title" class="hero__title h-mega" data-lines><span class="sr-only">FuzeComs. </span><span class="line"><span class="line-in" style="--i:0">SPOKEN PLANS</span></span><span class="line"><span class="line-in grad-text" style="--i:1">OF PROSPERITY.</span></span></h1>
+    <div class="hero__foot">
+      <div class="hero__copy">
+        <p data-reveal style="--d:.5s">Creative strategy, branding, marketing, digital experiences and events built to move ideas forward.</p>
+        <div class="hero__actions" data-reveal style="--d:.65s">
+          <a class="btn " href="contact.html" data-magnetic>Start a project <span class="btn__arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <ul class="hero__chips" data-reveal="fade" style="--d:.9s" aria-label="Capabilities">
+        <li><a href="services.html#creative-agency">Creative</a></li>
+        <li><a href="services.html#social-media-marketing">Social</a></li>
+        <li><a href="services.html#marketing-consultancy">Marketing</a></li>
+        <li><a href="services.html#brand-strategy">Brand</a></li>
+        <li><a href="services.html#web-development">Web</a></li>
+        <li><a href="services.html#events">Events</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<!-- 2 · INTRODUCTION -->
+<section class="section on-paper" id="intro" aria-labelledby="intro-title">
+  <div class="container intro__grid">
+    <h2 id="intro-title" class="intro__title h-xl" data-lines><span class="line"><span class="line-in" style="--i:0">WE TURN IDEAS</span></span><span class="line"><span class="line-in grad-text" style="--i:1">INTO EXPERIENCES.</span></span></h2>
+    <p class="intro__eq" data-reveal><span>Creativity</span><span class="op" aria-hidden="true">+</span><span>Strategy</span><span class="op" aria-hidden="true">=</span><span class="out">Experiences</span></p>
+    <div class="intro__side">
+      <p data-reveal><strong>FuzeComs is a South African creative agency</strong> working across creative, marketing, branding, digital and events.</p>
+      <p data-reveal>We combine creativity and strategy to help brands and organisations communicate clearly, grow with intent and create experiences people remember, on screen and in real life.</p>
+      <p data-reveal>Ideas are powerful. But ideas need communication, strategy and execution to become meaningful. That is the space we work in.</p>
+      <p data-reveal><a class="link-arrow" href="about.html">About FuzeComs <span class="btn__arrow" aria-hidden="true">→</span></a></p>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · SERVICES -->
+<section class="section on-dark" aria-labelledby="svc-title">
+  <div class="container">
+    <div class="svc-head">
+      <div>
+        <p class="eyebrow" data-reveal="fade">What we do</p>
+        <h2 id="svc-title" class="h-xl" data-lines style="margin-top:22px"><span class="line"><span class="line-in" style="--i:0">SIX CAPABILITIES.</span></span><span class="line"><span class="line-in grad-text" style="--i:1">ONE PLAN.</span></span></h2>
+      </div>
+      <p class="lede" data-reveal>Each capability stands on its own, and works harder alongside the others.</p>
+    </div>
+    <ol class="svc-list">
+      <li class="svc" data-reveal style="--d:0.04s">
+        <a class="svc__row" href="services.html#creative-agency">
+          <span class="svc__no" data-count="1">01</span>
+          <h3 class="svc__name">Creative Agency</h3>
+          <p class="svc__desc">Creative direction, graphic design, campaign concepts, visual content and creative production.</p>
+          <span class="svc__arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
+      <li class="svc" data-reveal style="--d:0.08s">
+        <a class="svc__row" href="services.html#social-media-marketing">
+          <span class="svc__no" data-count="2">02</span>
+          <h3 class="svc__name">Social Media Marketing</h3>
+          <p class="svc__desc">Social media management, content strategy, campaign content, audience engagement and platform growth.</p>
+          <span class="svc__arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
+      <li class="svc" data-reveal style="--d:0.12s">
+        <a class="svc__row" href="services.html#marketing-consultancy">
+          <span class="svc__no" data-count="3">03</span>
+          <h3 class="svc__name">Marketing Consultancy</h3>
+          <p class="svc__desc">Marketing strategy, campaign planning, positioning, communication strategy and business-focused marketing advice.</p>
+          <span class="svc__arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
+      <li class="svc" data-reveal style="--d:0.16s">
+        <a class="svc__row" href="services.html#brand-strategy">
+          <span class="svc__no" data-count="4">04</span>
+          <h3 class="svc__name">Brand Strategy</h3>
+          <p class="svc__desc">Brand positioning, brand identity direction, messaging, audience definition and long-term brand development.</p>
+          <span class="svc__arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
+      <li class="svc" data-reveal style="--d:0.20s">
+        <a class="svc__row" href="services.html#web-development">
+          <span class="svc__no" data-count="5">05</span>
+          <h3 class="svc__name">Web Development &amp; Maintenance</h3>
+          <p class="svc__desc">Website design, development, responsive digital experiences, website updates, optimisation and ongoing maintenance.</p>
+          <span class="svc__arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
+      <li class="svc" data-reveal style="--d:0.24s">
+        <a class="svc__row" href="services.html#events">
+          <span class="svc__no" data-count="6">06</span>
+          <h3 class="svc__name">Events</h3>
+          <p class="svc__desc">Event conceptualisation, creative direction, marketing, promotional material, media and event execution.</p>
+          <span class="svc__arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- 4 · WORK -->
+<section class="section on-paper" id="work" aria-labelledby="work-title">
+  <div class="container">
+    <div class="work-head">
+      <div>
+        <p class="eyebrow" data-reveal="fade">Selected work</p>
+        <h2 id="work-title" class="h-xl" data-lines style="margin-top:22px"><span class="line"><span class="line-in" style="--i:0">WORK THAT</span></span><span class="line"><span class="line-in grad-text" style="--i:1">SPEAKS.</span></span></h2>
+      </div>
+      <p data-reveal><a class="btn btn--ghost" href="work.html" >View all work <span class="btn__arrow" aria-hidden="true">→</span></a></p>
+    </div>
+    <div class="work-grid">
+      <article class="work-card wg-a" data-reveal>
+        <a class="work-card__link" href="work.html#wardrobe-avenue" data-cursor>
+          <div class="media ph work-card__media" data-img="wardrobe-avenue" data-tone="1" data-alt="Wardrobe Avenue project artwork" data-mask><span class="media__label"><b>Image placeholder</b><span>Wardrobe Avenue cover image</span></span></div>
+          <span class="work-card__cta" aria-hidden="true">View project →</span>
+          <div class="work-card__meta">
+            <span class="work-card__no">01</span>
+            <h3 class="work-card__title display">Wardrobe Avenue</h3>
+            <ul class="tags"><li>Social Media Marketing</li><li>Creative</li><li>Content</li></ul>
+          </div>
+        </a>
+      </article>
+      <article class="work-card wg-b" data-reveal>
+        <a class="work-card__link" href="work.html#danko-is-thank-you" data-cursor>
+          <div class="media ph work-card__media" data-img="danko" data-tone="2" data-alt="Danko Is Thank You website project" data-mask><span class="media__label"><b>Image placeholder</b><span>Danko Is Thank You cover image</span></span></div>
+          <span class="work-card__cta" aria-hidden="true">View project →</span>
+          <div class="work-card__meta">
+            <span class="work-card__no">02</span>
+            <h3 class="work-card__title display">Danko Is Thank You</h3>
+            <ul class="tags"><li>Web Development</li></ul>
+          </div>
+        </a>
+      </article>
+      <article class="work-card wg-c" data-reveal>
+        <a class="work-card__link" href="work.html#the-foundation-barbershop" data-cursor>
+          <div class="media ph work-card__media" data-img="foundation-barbershop" data-tone="3" data-alt="The Foundation Barbershop project artwork" data-mask><span class="media__label"><b>Image placeholder</b><span>The Foundation Barbershop cover image</span></span></div>
+          <span class="work-card__cta" aria-hidden="true">View project →</span>
+          <div class="work-card__meta">
+            <span class="work-card__no">03</span>
+            <h3 class="work-card__title display">The Foundation Barbershop</h3>
+            <ul class="tags"><li>Social Media</li><li>Creative Communication</li></ul>
+          </div>
+        </a>
+      </article>
+      <article class="work-card wg-d" data-reveal>
+        <a class="work-card__link" href="work.html#mingyun-eggs" data-cursor>
+          <div class="media ph work-card__media" data-img="mingyun-eggs" data-tone="4" data-alt="Mingyun Eggs campaign creative" data-mask><span class="media__label"><b>Image placeholder</b><span>Mingyun Eggs cover image</span></span></div>
+          <span class="work-card__cta" aria-hidden="true">View project →</span>
+          <div class="work-card__meta">
+            <span class="work-card__no">04</span>
+            <h3 class="work-card__title display">Mingyun Eggs</h3>
+            <ul class="tags"><li>Marketing</li><li>Campaign Creative</li></ul>
+          </div>
+        </a>
+      </article>
+      <article class="work-card wg-e" data-reveal>
+        <a class="work-card__link" href="work.html#fuzecoms-events" data-cursor>
+          <div class="media ph work-card__media" data-img="fuzecoms-events" data-tone="5" data-alt="FuzeComs Events capability" data-mask><span class="media__label"><b>Image placeholder</b><span>FuzeComs Events cover image — event photography</span></span></div>
+          <span class="work-card__cta" aria-hidden="true">View project →</span>
+          <div class="work-card__meta">
+            <span class="work-card__no">05</span>
+            <h3 class="work-card__title display">FuzeComs Events</h3>
+            <ul class="tags"><li>Events</li><li>Creative Direction</li><li>Execution</li></ul>
+          </div>
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · DANKO IS THANK YOU FEATURE -->
+<section class="section on-dark" id="danko" aria-labelledby="danko-title">
+  <div class="container">
+    <div class="feature__head">
+      <h2 id="danko-title" class="h-xl" data-lines><span class="line"><span class="line-in" style="--i:0">WE BUILD</span></span><span class="line"><span class="line-in" style="--i:1">DIGITAL</span></span><span class="line"><span class="line-in grad-text" style="--i:2">EXPERIENCES.</span></span></h2>
+      <div class="copy">
+        <p data-reveal>From brand communication to digital experiences, FuzeComs creates websites designed to give businesses and brands a stronger presence online.</p>
+        <p data-reveal>Featured project: FuzeComs created the website for <strong>Danko Is Thank You</strong>, a South African streetwear label.</p>
+      </div>
+    </div>
+
+    <div class="devices" data-reveal>
+      <div class="device-desktop" data-parallax="0.03">
+        <div class="device-bar" aria-hidden="true"><i></i><i></i><i></i><span>Danko Is Thank You — website address goes here</span></div>
+        <div class="media ph " data-img="danko-desktop" data-tone="2" data-alt="Desktop view of the Danko Is Thank You website" ><span class="media__label"><b>Image placeholder</b><span>Desktop screenshot of the Danko Is Thank You website</span></span></div>
+      </div>
+      <div class="device-phone" data-parallax="-0.05">
+        <div class="media ph " data-img="danko-mobile" data-tone="4" data-alt="Mobile view of the Danko Is Thank You website" ><span class="media__label"><b>Image placeholder</b><span>Mobile screenshot of the Danko Is Thank You website</span></span></div>
+      </div>
+    </div>
+
+    <div class="ui-strip">
+      <div class="ui-strip__title"><p class="eyebrow">Selected interface elements</p></div>
+      <div class="ui-strip__grid">
+        <div class="media ph " data-img="danko-ui-1" data-tone="1" data-alt="Selected interface element from the Danko Is Thank You website" data-reveal><span class="media__label"><b>Image placeholder</b><span>Interface element 1 — e.g. navigation or hero</span></span></div>
+        <div class="media ph " data-img="danko-ui-2" data-tone="3" data-alt="Selected interface element from the Danko Is Thank You website" data-reveal style="--d:.1s"><span class="media__label"><b>Image placeholder</b><span>Interface element 2 — e.g. product or content layout</span></span></div>
+        <div class="media ph " data-img="danko-ui-3" data-tone="5" data-alt="Selected interface element from the Danko Is Thank You website" data-reveal style="--d:.2s"><span class="media__label"><b>Image placeholder</b><span>Interface element 3 — e.g. detail or mobile menu</span></span></div>
+      </div>
+    </div>
+
+    <div class="feature__foot">
+      <p>Service: Web Development</p>
+      <a class="link-arrow" href="work.html#danko-is-thank-you">View the case study <span class="btn__arrow" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · BRAND PHILOSOPHY (compact) -->
+<section class="section section--tight on-paper philo" aria-labelledby="philo-title">
+  <div class="container">
+    <p class="eyebrow" data-reveal="fade">Brand philosophy</p>
+    <h2 id="philo-title" class="philo__title h-xl" data-lines><span class="line"><span class="line-in" style="--i:0">SPOKEN PLANS</span></span><span class="line"><span class="line-in grad-text" style="--i:1">OF PROSPERITY.</span></span></h2>
+    <div class="philo__between">
+      <div class="between" aria-hidden="true"><span>Plan</span><span class="between__bar"><span class="between__dot"></span></span><span>Execution</span></div>
+      <p data-reveal>FuzeComs exists somewhere between the plan and the execution.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · PROCESS -->
+<section class="section on-dark" aria-labelledby="process-title">
+  <div class="container">
+    <p class="eyebrow" data-reveal="fade">How we work</p>
+    <h2 id="process-title" class="h-xl" data-lines style="margin-top:22px"><span class="line"><span class="line-in" style="--i:0">FOUR STAGES.</span></span><span class="line"><span class="line-in grad-text" style="--i:1">ONE DIRECTION.</span></span></h2>
+    <div class="process__grid">
+      <div class="process__tabs" role="tablist" aria-label="Process stages" aria-orientation="vertical">
+        <button class="process__tab" role="tab" id="tab-0" aria-controls="panel-0" aria-selected="true" tabindex="0" type="button"><span>01</span><b>DISCOVER</b></button>
+        <button class="process__tab" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="false" tabindex="-1" type="button"><span>02</span><b>STRATEGISE</b></button>
+        <button class="process__tab" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1" type="button"><span>03</span><b>CREATE</b></button>
+        <button class="process__tab" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1" type="button"><span>04</span><b>EXECUTE</b></button>
+      </div>
+      <div class="process__panels">
+        <div class="process__panel is-active" role="tabpanel" id="panel-0" aria-labelledby="tab-0">
+          <span class="big-no grad-text" aria-hidden="true">01</span>
+          <p>Understand the brand, audience, challenge and objective.</p>
+          <ul><li>Brand and business context</li><li>Audience and market questions</li><li>Goals, and what success should look like</li></ul>
+        </div>
+        <div class="process__panel" role="tabpanel" id="panel-1" aria-labelledby="tab-1">
+          <span class="big-no grad-text" aria-hidden="true">02</span>
+          <p>Develop the strategic direction and communication approach.</p>
+          <ul><li>Positioning and key messages</li><li>Channel and campaign direction</li><li>A clear plan to build against</li></ul>
+        </div>
+        <div class="process__panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2">
+          <span class="big-no grad-text" aria-hidden="true">03</span>
+          <p>Develop the creative, digital or marketing solution.</p>
+          <ul><li>Concepts, design and content</li><li>Websites and digital experiences</li><li>Campaign and event materials</li></ul>
+        </div>
+        <div class="process__panel" role="tabpanel" id="panel-3" aria-labelledby="tab-3">
+          <span class="big-no grad-text" aria-hidden="true">04</span>
+          <p>Launch, communicate, activate and maintain.</p>
+          <ul><li>Launch and publishing</li><li>Activation and audience engagement</li><li>Ongoing updates and maintenance</li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 · EVENTS -->
+<section class="section events on-dark-2" aria-labelledby="events-title">
+  <div class="container">
+    <div class="events__top">
+      <h2 id="events-title" class="h-xl" data-lines><span class="line"><span class="line-in" style="--i:0">FROM SCREEN</span></span><span class="line"><span class="line-in grad-text" style="--i:1">TO REAL LIFE.</span></span></h2>
+      <div class="copy">
+        <p data-reveal>FuzeComs also works in events, bringing together creative direction, marketing, branding, promotional material, media and execution, so an idea can move from a feed to a venue without losing its voice.</p>
+        <a class="btn btn--ghost" href="events.html" data-magnetic>Explore events <span class="btn__arrow" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="sr-stage" role="img" aria-label="Illustration: a digital screen on the left gives way to a lit stage on the right.">
+      <div class="sr-layer sr-screen"><div class="sr-screen__ui"><i></i><div class="box"></div><i></i><i></i></div></div>
+      <div class="sr-layer sr-live"></div>
+      <div class="sr-edge"></div>
+      <span class="sr-tag sr-tag--l">On screen</span>
+      <span class="sr-tag sr-tag--r">In real life</span>
+    </div>
+    <ul class="events__chips" aria-label="What events can include"><li>Creative direction</li><li>Marketing</li><li>Branding</li><li>Promotional material</li><li>Media</li><li>Execution</li></ul>
+  </div>
+</section>
+
+<!-- 9 · WHY FUZECOMS -->
+<section class="section on-paper" aria-labelledby="why-title">
+  <div class="container why__grid">
+    <div class="why__title">
+      <p class="eyebrow" data-reveal="fade">Why FuzeComs</p>
+      <h2 id="why-title" class="h-lg" data-lines><span class="line"><span class="line-in" style="--i:0">AN APPROACH,</span></span><span class="line"><span class="line-in grad-text" style="--i:1">NOT A FORMULA.</span></span></h2>
+    </div>
+    <ol class="why__list"><li class="why__item" data-reveal><span>01</span><h3>Strategy before decoration</h3><p>We decide what the work needs to say before we decide how it looks.</p></li><li class="why__item" data-reveal><span>02</span><h3>Creativity with purpose</h3><p>Every idea is tied to an objective, an audience and somewhere to land.</p></li><li class="why__item" data-reveal><span>03</span><h3>Communication that connects</h3><p>Clear words and visuals that speak with people, not at them.</p></li><li class="why__item" data-reveal><span>04</span><h3>Ideas built for execution</h3><p>Production, platforms and delivery are considered while the idea is still being shaped.</p></li><li class="why__item" data-reveal><span>05</span><h3>Long-term brand thinking</h3><p>Work that fits a bigger picture, so each project strengthens the brand instead of starting over.</p></li></ol>
+  </div>
+</section>
+
+<!-- 10 · TESTIMONIALS (placeholders — replace with real quotes) -->
+<section class="section on-dark" aria-labelledby="quotes-title">
+  <div class="container">
+    <div class="quotes__head">
+      <div>
+        <p class="eyebrow" data-reveal="fade">Client words</p>
+        <h2 id="quotes-title" class="h-lg" data-lines style="margin-top:22px"><span class="line"><span class="line-in" style="--i:0">WHAT CLIENTS SAY.</span></span></h2>
+      </div>
+    </div>
+    <div class="quotes__grid">
+        <figure class="quote" data-reveal style="--d:0.00s">
+          <div>
+            <span class="quote__flag">Placeholder</span>
+            <span class="quote__mark grad-text" aria-hidden="true">“</span>
+          </div>
+          <blockquote><p>CLIENT TESTIMONIAL GOES HERE</p></blockquote>
+          <figcaption><span>Client name</span><span>Role · Organisation</span></figcaption>
+        </figure>
+        <figure class="quote" data-reveal style="--d:0.08s">
+          <div>
+            <span class="quote__flag">Placeholder</span>
+            <span class="quote__mark grad-text" aria-hidden="true">“</span>
+          </div>
+          <blockquote><p>CLIENT TESTIMONIAL GOES HERE</p></blockquote>
+          <figcaption><span>Client name</span><span>Role · Organisation</span></figcaption>
+        </figure>
+        <figure class="quote" data-reveal style="--d:0.16s">
+          <div>
+            <span class="quote__flag">Placeholder</span>
+            <span class="quote__mark grad-text" aria-hidden="true">“</span>
+          </div>
+          <blockquote><p>CLIENT TESTIMONIAL GOES HERE</p></blockquote>
+          <figcaption><span>Client name</span><span>Role · Organisation</span></figcaption>
+        </figure>
+    </div>
+    <p class="quotes__note">These cards are placeholders. Real testimonials will be added here once approved by clients.</p>
+  </div>
+</section>
+
+<!-- 11 · FINAL CTA -->
+<section class="cta-final" aria-labelledby="final-title">
+  <div class="cta-final__glow" aria-hidden="true"></div>
+  <div class="container cta-final__inner">
+    <h2 id="final-title" class="cta-final__title display" data-lines><span class="line"><span class="line-in" style="--i:0">WHAT'S THE</span></span><span class="line"><span class="line-in grad-text" style="--i:1">PLAN?</span></span></h2>
+    <p class="lede" data-reveal>Let's turn it into something people can see, experience and remember.</p>
+    <div data-reveal><a class="btn " href="contact.html" data-magnetic>Start a project <span class="btn__arrow" aria-hidden="true">→</span></a></div>
+    <div class="cta-final__sign" data-reveal>
+      <img src="assets/images/logo-primary-white.png" width="900" height="594" loading="lazy" alt="FuzeComs — Fuzelihle Communications">
+      <p>Spoken Plans Of Prosperity.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer on-dark-2">
+  <div class="container">
+    <p class="site-footer__motto display" aria-label="Spoken Plans Of Prosperity.">Spoken Plans<br><span class="grad-text">Of Prosperity.</span></p>
+    <div class="site-footer__grid">
+      <div class="site-footer__brand">
+        <img src="assets/images/logo-primary-white.png" width="900" height="594" loading="lazy" alt="FuzeComs — Fuzelihle Communications">
+        <p>A South African creative agency across creative, marketing, branding, digital and events.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h2>Navigate</h2>
+        <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="work.html">Work</a></li><li><a href="events.html">Events</a></li><li><a href="insights.html">Insights</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </nav>
+      <nav aria-label="Services">
+        <h2>Services</h2>
+        <ul><li><a href="services.html#creative-agency">Creative Agency</a></li><li><a href="services.html#social-media-marketing">Social Media Marketing</a></li><li><a href="services.html#marketing-consultancy">Marketing Consultancy</a></li><li><a href="services.html#brand-strategy">Brand Strategy</a></li><li><a href="services.html#web-development">Web Development &amp; Maintenance</a></li><li><a href="services.html#events">Events</a></li></ul>
+      </nav>
+      <div>
+        <h2>Contact</h2>
+        <address>
+          <a data-contact="email" class="placeholder-text">[ your email address ]</a>
+          <a data-contact="phone" class="placeholder-text">[ your phone number ]</a>
+          <span data-contact="location" class="placeholder-text">[ your business location ]</span>
+        </address>
+        <div class="site-footer__social" aria-label="Social media"><a data-social="instagram" class="placeholder-text">Instagram</a><a data-social="facebook" class="placeholder-text">Facebook</a><a data-social="linkedin" class="placeholder-text">LinkedIn</a><a data-social="tiktok" class="placeholder-text">TikTok</a><a data-social="x" class="placeholder-text">X</a></div>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© 2026 FuzeComs. All rights reserved.</span>
+      <span>FuzeComs · Fuzelihle Communications</span>
+    </div>
+  </div>
+</footer>
+
+<div class="pt" aria-hidden="true"><img src="assets/images/logo-icon.png" width="74" height="72" alt=""></div>
+<div class="grain" aria-hidden="true"></div>
+
+  <script src="js/site-config.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/home.js" defer></script>
+</body>
+</html>
